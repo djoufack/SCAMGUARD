@@ -10,6 +10,8 @@ Une étape de parcours métier n'est comptée que si elle a trois preuves matér
 2. Le lien vers l'exécution de l'intégration continue et le nom du test.
 3. La ligne horodatée en base dans le dossier de démonstration.
 
-Les artefacts d'intégration continue des preuves ont une conservation courte (7 jours). Ce contrôle est informatif : il ne doit jamais ralentir ni bloquer l'implémentation des parcours.
+Les artefacts d'intégration continue des preuves ont une conservation courte (7 jours). Ce contrôle est informatif : il ne doit jamais ralentir ni bloquer l'implémentation des parcours. Si l'enregistrement des preuves venait à ralentir l'implémentation, il est suspendu.
 
-Les vidéos de démonstration commentées à voix haute ne se font que sur demande expresse.
+Chaque parcours affiche sur la page de suivi sa vidéo de preuve sous-titrée, sans voix, mise à jour automatiquement, avec un carton « Fait / Reste à faire ».
+
+Les vidéos de démonstration commentées à voix haute, et le montage destiné au client (un fichier par parcours, avec sous-titres et carton final, sans identifiants internes), ne se font que sur demande expresse.
